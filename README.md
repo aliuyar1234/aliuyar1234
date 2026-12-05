@@ -16,6 +16,7 @@ Principal AI Engineer in Vienna working on AI evaluation, alignment, security, m
 | Vizing's conjecture (1963) | `γ(G □ H) ≥ 1397/2000 = 0.6985 γ(G)γ(H)` | Exact rational Farkas certificate (+ `≥ 7/10` packing regime) | [Paper](https://aliuyar.dev/math/vizing-conjecture-domination-product/) · [`10.5281/zenodo.24852112`](https://doi.org/10.5281/zenodo.24852112) |
 | Marton / PFR conjecture over `𝔽₂ⁿ` | Covering `C₁₈ < 4.9980864 < 5` (`c_KL < 4`) | Exact rational certificate (182 identities, 52,497 multipliers) | [Paper](https://aliuyar.dev/math/marton-pfr-exponent-below-5/) · [`10.5281/zenodo.24852123`](https://doi.org/10.5281/zenodo.24852123) |
 | Erdős minimum modulus (1950) | Every distinct covering system has `m ≤ 13,224` | Exact integer C++20 certificate (UBSan) | [Paper](https://aliuyar.dev/math/covering-systems-minimum-modulus-13224/) · [`10.5281/zenodo.24852171`](https://doi.org/10.5281/zenodo.24852171) |
+| Erdős minimum overlap problem (1955) | `μ ≥ 0.380635951724713` (continuous & all-`N` discrete) | End-to-end Lean 4.34.0 (`leanchecker` exit 0, 760 modules) | [Paper](https://aliuyar.dev/math/erdos-minimum-overlap-bound/) · [`10.5281/zenodo.24864869`](https://doi.org/10.5281/zenodo.24864869) |
 | Ambidextrous moving sofa & Hadwiger `ℝ⁴` | `C₄₁b ≤ 413/250 = 1.652` · `H₄ ≤ 92` | End-to-end Lean 4.34.0 (`leanchecker` exit 0, standard axioms) | [Sofa](https://aliuyar.dev/math/ambidextrous-moving-sofa-1652/) · [Hadwiger](https://aliuyar.dev/math/hadwiger-illumination-dimensions-4-to-8/) |
 | Intersecting Ryser (`r = 6`) & Caccetta–Häggkvist | `τ ≤ 5` at `r = 6` · `δ⁺ ≥ (1453/4292)n` | End-to-end Lean 4.34.0 (`leanchecker` exit 0, standard axioms) | [Ryser](https://aliuyar.dev/math/ryser-conjecture-intersecting/) · [C–H](https://aliuyar.dev/math/caccetta-haggkvist-all-orders/) |
 
@@ -23,7 +24,7 @@ Principal AI Engineer in Vienna working on AI evaluation, alignment, security, m
 
 ### Core Repositories
 
-- **[`verified-math-bounds`](https://github.com/aliuyar1234/verified-math-bounds)** — 27 original preprints across functional analysis, spectral PDEs, convex geometry, number theory, and graph theory (27 Zenodo DOIs, exact certificates, 339k lines of Lean 4 across 19 projects).
+- **[`verified-math-bounds`](https://github.com/aliuyar1234/verified-math-bounds)** — 27 original preprints across functional analysis, spectral PDEs, convex geometry, number theory, and graph theory (27 Zenodo DOIs, exact certificates, 397k lines of Lean 4 across 20 projects).
 - **[`verified-combinatorics`](https://github.com/aliuyar1234/verified-combinatorics)** — 18 original combinatorics manuscripts with Lean 4 formalizations and exact certificates (incl. `F_e(3,3;4) ≤ 652`, Ryser `r = 6`, Caccetta–Häggkvist, Turán `K₄⁽³⁾⁻`).
 - **[`lean4-landmark-formalizations`](https://github.com/aliuyar1234/lean4-landmark-formalizations)** — 194 merged Lean 4 PRs on [Left to Solve](https://lefttosolve.com/a/aliuyar1234) (21 root problems credited, incl. Aharoni–Berger infinite Menger, Gromov's polynomial growth, and Guth–Katz distinct distances; [Compendium DOI `10.5281/zenodo.24765189`](https://doi.org/10.5281/zenodo.24765189)).
 
