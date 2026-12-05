@@ -10,7 +10,7 @@ Principal AI Engineer in Vienna working on AI evaluation, alignment, security, m
 
 | Problem | Result | Verification | Paper & DOI |
 | :--- | :--- | :--- | :--- |
-| Complex Grothendieck constant (Haagerup 1987) | `1.40095 < K_G(ℂ) < 1.4045024 < 1.4045759` | Exact Python/C++/GMP certs + Lean 4 analytic reduction (`≤ 1.40457` mod `hpay`) | [Paper](https://aliuyar.dev/math/haagerup-complex-grothendieck-disproof/) · [`10.5281/zenodo.24852145`](https://doi.org/10.5281/zenodo.24852145) |
+| Complex Grothendieck constant (Haagerup 1987) | `1.40095 < K_G(ℂ) < 1.4045024 < 1.4045759` | End-to-end Lean 4.34.0 disproof (`K_G(ℂ) ≤ 1.40457 < γ†⁻¹`, `leanchecker` exit 0, 1,361 modules) + exact Python/C++/GMP certs | [Paper](https://aliuyar.dev/math/haagerup-complex-grothendieck-disproof/) · [`10.5281/zenodo.24869134`](https://doi.org/10.5281/zenodo.24869134) |
 | Edge Folkman number `F_e(3,3;4)` | `F_e(3,3;4) ≤ 652` (down from 786) | End-to-end pure Lean 4.34.0 (zero Mathlib, `leanchecker` exit 0) | [Paper](https://aliuyar.dev/math/edge-folkman-652/) · [`10.5281/zenodo.24859995`](https://doi.org/10.5281/zenodo.24859995) |
 | Tuza's conjecture (1981) | `τ(G) ≤ 2.6999613 ν(G) < 2.70 ν(G)` | Exact integer Farkas certificate + written proofs | [Paper](https://aliuyar.dev/math/tuza-conjecture-below-27-10/) · [`10.5281/zenodo.24852117`](https://doi.org/10.5281/zenodo.24852117) |
 | Vizing's conjecture (1963) | `γ(G □ H) ≥ 1397/2000 = 0.6985 γ(G)γ(H)` | Exact rational Farkas certificate (+ `≥ 7/10` packing regime) | [Paper](https://aliuyar.dev/math/vizing-conjecture-domination-product/) · [`10.5281/zenodo.24852112`](https://doi.org/10.5281/zenodo.24852112) |
@@ -24,7 +24,7 @@ Principal AI Engineer in Vienna working on AI evaluation, alignment, security, m
 
 ### Core Repositories
 
-- **[`verified-math-bounds`](https://github.com/aliuyar1234/verified-math-bounds)** — 27 original preprints across functional analysis, spectral PDEs, convex geometry, number theory, and graph theory (27 Zenodo DOIs, exact certificates, ~680k lines of Lean 4 across 21 projects).
+- **[`verified-math-bounds`](https://github.com/aliuyar1234/verified-math-bounds)** — 27 original preprints across functional analysis, spectral PDEs, convex geometry, number theory, and graph theory (27 Zenodo DOIs, exact certificates, ~708k lines of Lean 4 across 21 projects).
 - **[`verified-combinatorics`](https://github.com/aliuyar1234/verified-combinatorics)** — 18 original combinatorics manuscripts with Lean 4 formalizations and exact certificates (incl. `F_e(3,3;4) ≤ 652`, Ryser `r = 6`, Caccetta–Häggkvist, Turán `K₄⁽³⁾⁻`).
 - **[`lean4-landmark-formalizations`](https://github.com/aliuyar1234/lean4-landmark-formalizations)** — 194 merged Lean 4 PRs on [Left to Solve](https://lefttosolve.com/a/aliuyar1234) (21 root problems credited, incl. Aharoni–Berger infinite Menger, Gromov's polynomial growth, and Guth–Katz distinct distances; [Compendium DOI `10.5281/zenodo.24765189`](https://doi.org/10.5281/zenodo.24765189)).
 
