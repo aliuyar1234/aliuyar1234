@@ -8,28 +8,26 @@ Principal AI Engineer in Vienna working on AI evaluation, alignment, security, m
 
 ### AI Research
 
-Empirical and systems work asking whether claims about models hold up under harder tests ([full index & interactive plates](https://aliuyar.dev/research/)):
+Empirical and systems research asking whether claims about models hold up under harder tests ([full index & interactive plates](https://aliuyar.dev/research/)):
 
-- **Multilingual representations & fMRI** — Across 94 listeners in English, French, and Chinese (XLM-R, NLLB-200), the shared cross-lingual component predicts semantic cortex better than language-specific residuals in 6/6 tests, carried predominantly by attention states.
-- **Evaluation & step verification** — Criterion-fidelity checks for LLM judges, step-level vs. outcome-level hidden-state verifiers, and evidence-sufficiency probes.
-- **Agent safety, memory & interpretability** — First-unsafe-step counterfactual DPO against metric gaming, selective revocation and replay after prompt injection, and matched-control calibration for mechanistic interpretability claims.
+- **[Multilingual representations & fMRI](https://aliuyar.dev/research/language-neutral-or-language-specific/)** ([`10.5281/zenodo.19185476`](https://doi.org/10.5281/zenodo.19185476) · [Paper 2](https://aliuyar.dev/research/inside-the-multilingual-transformer/)) — Across `94` listeners in `3` languages (`XLM-R`, `NLLB-200`), the shared cross-lingual component predicts semantic regions better than language-specific residuals in `6/6` tests, sitting mainly on the attention side (`9/12` winning taps across ROIs, none FFN).
+- **[Criterion fidelity in LLM judges](https://aliuyar.dev/research/criterion-fidelity-in-llm-judges/)** ([`10.5281/zenodo.19332782`](https://doi.org/10.5281/zenodo.19332782)) — On BioRubric, ordinary accuracy hides path dependence: `0.78` accuracy vs. `0.50` criterion fidelity (`Qwen2.5-14B-Instruct`) and `0.73` vs. `0.22` (`Llama-3.1-8B-Instruct`).
+- **[Selective revocation and replay](https://aliuyar.dev/research/selective-revocation-and-replay/)** ([`10.5281/zenodo.18967060`](https://doi.org/10.5281/zenodo.18967060)) — Post-compromise recovery for persisted agent memory reaches `0` residual attack success and `0.75` retention on retrieval memory while cutting recovery cost from `17` to `9` extra LLM calls.
 
 ---
 
 ### Machine-Checked Mathematics
 
-Proofs and certificates are built with AI-assisted optimization and formalization pipelines directed by the author and verified by Lean 4.34.0 + `leanchecker` (standard axioms only) or standalone exact-arithmetic scripts.
+AI-assisted optimization and formalization pipelines directed by the author, graded by Lean 4.34.0 and its external kernel checker (`leanchecker`, standard axioms only) or standalone exact-arithmetic verifiers. All original preprints await independent peer review.
 
 | Problem | Result | Verification | Paper & DOI |
 | :--- | :--- | :--- | :--- |
-| Complex Grothendieck constant (Haagerup 1987) | `K_G(ℂ) ≤ 1.40457 < γ†⁻¹` · `1.40095 < K_G(ℂ) < 1.4045024` | Lean 4.34.0 disproof (1,361 modules) + exact Python/C++17/GMP enclosure | [Paper](https://aliuyar.dev/math/haagerup-complex-grothendieck-disproof/) · [`10.5281/zenodo.24869134`](https://doi.org/10.5281/zenodo.24869134) |
-| Erdős covering-system minimum modulus (#2; Hough 2015) | Tightens bound to `m ≤ 13,224` | Pure core Lean 4.34.0 (zero Mathlib, 12,392 modules) | [Paper](https://aliuyar.dev/math/covering-systems-minimum-modulus-13224/) · [`10.5281/zenodo.24908412`](https://doi.org/10.5281/zenodo.24908412) |
-| Marton / PFR conjecture over `𝔽₂ⁿ` | Covering `C₁₈ ≤ 4.998086352 < 5` (`c_KL < 4`) | Lean 4.34.0 (1,562 modules) | [Paper](https://aliuyar.dev/math/marton-pfr-exponent-below-5/) · [`10.5281/zenodo.24866019`](https://doi.org/10.5281/zenodo.24866019) |
-| Erdős minimum overlap problem (1955, #36) | `μ ≥ 0.380635951724713` (continuous & all finite `N`) | Lean 4.34.0 (760 modules) | [Paper](https://aliuyar.dev/math/erdos-minimum-overlap-bound/) · [`10.5281/zenodo.24864869`](https://doi.org/10.5281/zenodo.24864869) |
-| Edge Folkman number `Fₑ(3,3;4)` (#582) | `Fₑ(3,3;4) ≤ 652` (first machine-checked bound below published 786; Dhir preprint 483) | Pure core Lean 4.34.0 (zero Mathlib, 456 modules; v1 cert checked on EPAD #582) | [Paper](https://aliuyar.dev/math/edge-folkman-652/) · [`10.5281/zenodo.24887817`](https://doi.org/10.5281/zenodo.24887817) |
-| Tuza (1981) & Vizing (1963) | `τ(G) < 2.70 ν(G)` · `γ(G □ H) ≥ 0.6985 γ(G)γ(H)` | Exact integer / rational Farkas certificates + written proofs | [Tuza](https://aliuyar.dev/math/tuza-conjecture-below-27-10/) · [Vizing](https://aliuyar.dev/math/vizing-conjecture-domination-product/) |
-| Ambidextrous moving sofa & Hadwiger `ℝ⁴` | `C₄₁b ≤ 1.652` · `H₄ ≤ 92` | Lean 4.34.0 | [Sofa](https://aliuyar.dev/math/ambidextrous-moving-sofa-1652/) · [Hadwiger](https://aliuyar.dev/math/hadwiger-illumination-dimensions-4-to-8/) |
-| Intersecting Ryser (`r = 6`) & Caccetta–Häggkvist | `τ ≤ 5` at `r = 6` · `δ⁺ ≥ (1453/4292)n` | Lean 4.34.0 | [Ryser](https://aliuyar.dev/math/ryser-conjecture-intersecting/) · [C–H](https://aliuyar.dev/math/caccetta-haggkvist-all-orders/) |
+| Complex Grothendieck constant (Haagerup 1987) | `K_G(ℂ) ≤ 1.40457 < γ†⁻¹` · `1.40095 < K_G(ℂ) < 1.4045024` (prior `1.404899`, HJM 2026) | Lean 4.34.0 disproof (1,361 modules) + exact Python/C++17/GMP enclosure | [Paper](https://aliuyar.dev/math/haagerup-complex-grothendieck-disproof/) · [`10.5281/zenodo.24869134`](https://doi.org/10.5281/zenodo.24869134) |
+| Erdős covering-system minimum modulus (#2) | Tightens bound from `13,278` (Dai–Li–Li–Yi, Nov. 2026) to `m ≤ 13,224` (Hough 2015: `10¹⁶`) | Pure core Lean 4.34.0 (zero Mathlib, 12,392 modules) | [Paper](https://aliuyar.dev/math/covering-systems-minimum-modulus-13224/) · [`10.5281/zenodo.24908412`](https://doi.org/10.5281/zenodo.24908412) |
+| Marton / PFR conjecture over `𝔽₂ⁿ` | Covering `C₁₈ ≤ 4.998086352 < 5` (`c_KL < 4`; prior `5.2868`) | Lean 4.34.0 (1,562 modules) | [Paper](https://aliuyar.dev/math/marton-pfr-exponent-below-5/) · [`10.5281/zenodo.24866019`](https://doi.org/10.5281/zenodo.24866019) |
+| Erdős minimum overlap problem (1955, #36) | `μ ≥ 0.380635951724713` (continuous & all finite `N`; prior `0.3806359419`, Samar Dec. 2026; `0.379005` published, White 2022) | Lean 4.34.0 (760 modules) | [Paper](https://aliuyar.dev/math/erdos-minimum-overlap-bound/) · [`10.5281/zenodo.24864869`](https://doi.org/10.5281/zenodo.24864869) |
+
+Additional Lean 4 proofs and exact certificates in the [mathematics archive](https://aliuyar.dev/math/) cover edge Folkman `Fₑ(3,3;4) ≤ 652` (first machine-checked bound below the published `786`; Dhir Nov. 2026 preprint reaches `483`), Tuza (`< 2.70`), Vizing (`≥ 0.6985`), the ambidextrous moving sofa (`≤ 1.652`), Hadwiger illumination (`H₄ ≤ 92`), and intersecting Ryser (`r = 6`).
 
 ### Core Repositories
 
