@@ -2,7 +2,7 @@
 
 Principal AI Engineer in Vienna working on AI evaluation, alignment, security, mechanistic interpretability, and computer-assisted / machine-checked mathematics.
 
-**[aliuyar.dev](https://aliuyar.dev/)** · **[Mathematics Archive](https://aliuyar.dev/math/)** · **[AI Research](https://aliuyar.dev/research/)** · **[Left to Solve](https://lefttosolve.com/a/aliuyar1234)** · **[contact@aliuyar.dev](mailto:contact@aliuyar.dev)**
+**[aliuyar.dev](https://aliuyar.dev/)** · **[Mathematics Archive](https://aliuyar.dev/math/)** · **[AI Research](https://aliuyar.dev/research/)** · **[contact@aliuyar.dev](mailto:contact@aliuyar.dev)**
 
 ---
 
@@ -26,7 +26,7 @@ Principal AI Engineer in Vienna working on AI evaluation, alignment, security, m
 
 - **[`verified-math-bounds`](https://github.com/aliuyar1234/verified-math-bounds)** — 27 original preprints across functional analysis, spectral PDEs, convex geometry, number theory, and graph theory (27 Zenodo DOIs, exact certificates, 3.25M lines of Lean 4 across 22 projects, incl. Track 160 shards on Releases).
 - **[`verified-combinatorics`](https://github.com/aliuyar1234/verified-combinatorics)** — 18 original combinatorics manuscripts with Lean 4 formalizations and exact certificates (incl. `F_e(3,3;4) ≤ 652`, Ryser `r = 6`, Caccetta–Häggkvist, Turán `K₄⁽³⁾⁻`).
-- **[`lean4-landmark-formalizations`](https://github.com/aliuyar1234/lean4-landmark-formalizations)** — 201 merged Lean 4 PRs in [Left to Solve’s open-math-agents](https://github.com/lefttosolve2/open-math-agents) (snapshot: 2026-12-06) (the earlier compendium covers 21 credited root problems, incl. Aharoni–Berger infinite Menger, Gromov's polynomial growth, and Guth–Katz distinct distances; [Compendium DOI `10.5281/zenodo.24765189`](https://doi.org/10.5281/zenodo.24765189)).
+- **[`lean4-landmark-formalizations`](https://github.com/aliuyar1234/lean4-landmark-formalizations)** — Direct Lean 4 proofs of published landmark theorems (incl. Aharoni–Berger infinite Menger, Gromov's polynomial growth, and Guth–Katz distinct distances) formalized against external `FormalConjectures` statements ([Compendium DOI `10.5281/zenodo.24765189`](https://doi.org/10.5281/zenodo.24765189); independent CI archive on [Left to Solve](https://lefttosolve.com/a/aliuyar1234)).
 
 ### AI Research
 
