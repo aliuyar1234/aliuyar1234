@@ -2,7 +2,7 @@
 
 Principal AI Engineer in Vienna working on AI evaluation, alignment, security, mechanistic interpretability, and machine-checked mathematics.
 
-**[aliuyar.dev](https://aliuyar.dev/)** · **[AI Research](https://aliuyar.dev/research/)** · **[Mathematics](https://aliuyar.dev/math/)** · **[contact@aliuyar.dev](mailto:contact@aliuyar.dev)**
+**[aliuyar.dev](https://aliuyar.dev/)** · **[AI Research](https://aliuyar.dev/research/)** · **[Mathematics](https://aliuyar.dev/math/)** · **[ORCID](https://orcid.org/0009-0005-7490-8446)** · **[contact@aliuyar.dev](mailto:contact@aliuyar.dev)**
 
 ---
 
